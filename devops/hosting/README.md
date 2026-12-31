@@ -65,7 +65,7 @@ On the VPS you selected:
 4. Install Xem:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mailxem/mail/undefined/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/mailxem/mail/HEAD/scripts/install.sh | bash
 ```
 
 The wizard asks for the three origins, generates credentials and starts the services. Keep its protected state directory: it contains credentials required for updates and recovery. The [full Swarm guide](../swarm/README.md) covers inspecting/pinning the script, unattended configuration, updates, backup and restore.
