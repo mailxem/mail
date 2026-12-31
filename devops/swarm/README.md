@@ -16,7 +16,7 @@ The installer can initialize a new Swarm or use an existing manager. It refuses 
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mailxem/mail/undefined/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/mailxem/mail/HEAD/scripts/install.sh | bash
 ```
 
 Follow the address prompts. For example, on a trusted LAN, enter `http://192.168.1.10:3000`, `http://192.168.1.10:9001`, and `http://192.168.1.10:9000`, replacing the IP with your server's address.

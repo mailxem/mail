@@ -77,7 +77,7 @@ Prices change, so check [Amazon SES pricing](https://aws.amazon.com/ses/pricing/
 On a Linux host with **Docker Engine, Git, Python 3 and OpenSSL**, run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mailxem/mail/undefined/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/mailxem/mail/HEAD/scripts/install.sh | bash
 ```
 
 The wizard asks for the app, API and storage addresses. It builds the app and backend from the same repository revision, generates credentials, initializes Swarm when needed, and starts **Next.js + Go + PostgreSQL + Redis + RustFS**. No cloud storage account is required.
@@ -91,7 +91,7 @@ Open the printed `/auth/register` URL, create your account, and connect your own
 Prefer to read the script first?
 
 ```bash
-curl -fsSLo install-xem.sh https://raw.githubusercontent.com/mailxem/mail/undefined/scripts/install.sh
+curl -fsSLo install-xem.sh https://raw.githubusercontent.com/mailxem/mail/HEAD/scripts/install.sh
 less install-xem.sh
 bash install-xem.sh
 ```
